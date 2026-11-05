@@ -53,7 +53,7 @@
   @media (prefers-reduced-motion:reduce){.btn{animation:none}}
 
   /* ===== Cronômetro (topo fixo) ===== */
-  .timerbar{position:sticky;top:0;z-index:60;background:linear-gradient(90deg,var(--purple-dark),var(--purple));color:#fff;padding:9px 16px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;font-weight:800;font-size:15px;box-shadow:0 4px 14px -6px rgba(0,0,0,.4)}
+  .timerbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:linear-gradient(90deg,var(--purple-dark),var(--purple));color:#fff;padding:9px 16px;display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;font-weight:800;font-size:15px;box-shadow:0 4px 14px -6px rgba(0,0,0,.4)}
   .timerbar .msg{display:flex;align-items:center;gap:8px}
   .clock{display:inline-flex;gap:5px;align-items:center;font-family:'Poppins';font-variant-numeric:tabular-nums}
   .clock b{background:var(--yellow);color:var(--ink);border-radius:8px;padding:2px 8px;font-size:20px;min-width:44px;text-align:center}
@@ -163,6 +163,7 @@
   .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
   .testi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:12px}
   .testi p{font-size:15.5px}
+  .ex-tag{align-self:flex-start;background:#fff3c4;color:#6b4e00;border:1px dashed #d9a400;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
   .who{display:flex;align-items:center;gap:12px;margin-top:auto}
   .avatar{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
   .who b{display:block;font-size:15px}
@@ -472,31 +473,37 @@
 
     <div class="testis">
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“Eu estava muito ansiosa com a chegada da Helena. O guia dos primeiros dias foi meu salva-vidas, li tudo antes do parto e cheguei em casa bem mais tranquila.”</p>
         <div class="who"><div class="avatar" style="background:#e0115f">C</div><div><b>Camila R.</b><small>Mãe da Helena, 2 meses</small></div></div>
       </div>
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“A parte de amamentação me salvou. Eu já estava pensando em desistir por causa da dor, ajustei a pega com as dicas e hoje amamento sem sofrimento.”</p>
         <div class="who"><div class="avatar" style="background:#5a1a7a">J</div><div><b>Juliana M.</b><small>Mãe do Theo, 4 meses</small></div></div>
       </div>
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“Linguagem simples, direto ao ponto. Leio no celular enquanto o bebê mama. Já indiquei para duas amigas que estão grávidas.”</p>
         <div class="who"><div class="avatar" style="background:#c2185b">P</div><div><b>Patrícia S.</b><small>Mãe da Alice, 5 meses</small></div></div>
       </div>
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“O calendário de desenvolvimento está colado na minha geladeira. Todo mês eu vejo o que vem pela frente e fico muito mais tranquila.”</p>
         <div class="who"><div class="avatar" style="background:#8e24aa">A</div><div><b>Amanda L.</b><small>Mãe do Davi, 7 meses</small></div></div>
       </div>
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“As técnicas para cólica funcionaram aqui em casa. Meu marido também leu e agora a gente se reveza muito melhor.”</p>
         <div class="who"><div class="avatar" style="background:#e0115f">F</div><div><b>Fernanda O.</b><small>Mãe do Miguel, 1 mês</small></div></div>
       </div>
       <div class="testi">
+        <span class="ex-tag">Depoimento de exemplo · trocar pelo real</span>
         <span class="stars">★★★★★</span>
         <p>“O e-book Mãe sem Culpa me fez sentir acolhida. Ninguém fala dessa parte. Recomendo de olhos fechados.”</p>
         <div class="who"><div class="avatar" style="background:#5a1a7a">B</div><div><b>Bruna T.</b><small>Mãe da Laura, 3 meses</small></div></div>
