@@ -12,3 +12,7 @@ python3 ebooks/build.py
 ```
 
 (gera PDFs, capas e prévias; precisa de Python 3 com Pillow, Node e Playwright)
+
+## Segurança dos e-books
+
+O arquivo `.vercelignore` tira `ebooks/`, `assets/capas/` e `assets/paginas/` do site publicado: só a página de vendas vai para a Vercel, e os PDFs são entregues pela Kiwify depois do pagamento. Enquanto este repositório for público no GitHub, os PDFs e os textos continuam visíveis aqui; o certo é deixar o repositório privado.

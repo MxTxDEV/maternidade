@@ -1,0 +1,7 @@
+# O site publicado é só a página de vendas (index.html + assets/img + assets/web).
+# Os e-books pagos e os arquivos de origem nunca vão para a Vercel:
+# a entrega é feita pela Kiwify depois do pagamento.
+ebooks/
+assets/capas/
+assets/paginas/
+README.md
